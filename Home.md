@@ -4,12 +4,6 @@
     + [Map의 forEach 쓰는 방법](#map--foreach------)
     + [getOrDefault()](#getordefault--)
 
-- [HashMap<K,V>](#hashmap-k-v-)
-    + [put()](#put--)
-- [Map](#map)
-    + [Map의 forEach 쓰는 방법](#map--foreach------)
-
-
 ## HashMap<K,V>
 
 #### put()
