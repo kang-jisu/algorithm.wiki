@@ -2,6 +2,13 @@
     + [put()](#put--)
 - [Map](#map)
     + [Map의 forEach 쓰는 방법](#map--foreach------)
+    + [getOrDefault()](#getordefault--)
+
+- [HashMap<K,V>](#hashmap-k-v-)
+    + [put()](#put--)
+- [Map](#map)
+    + [Map의 forEach 쓰는 방법](#map--foreach------)
+
 
 ## HashMap<K,V>
 
@@ -27,3 +34,15 @@ for( Map.Entry<String, Integer> entry : hash.entrySet() ) {
 
 }
 ```
+#### getOrDefault()
+
+\- 찾는 키가 존재한다면 찾는 키의 값을 반환하고 없다면 기본 값을 반환하는 메서드
+
+```java
+getOrDefault(Object key, V DefaultValue)
+```
+
+```java
+ hash.put(parti, hash.getOrDefault(parti,0)+1);
+```
+
