@@ -2,7 +2,7 @@
     + [put()](#put)
 - [Map](#map)
     + [Map의 forEach 쓰는 방법](#map의-foreach-쓰는-방법)
-    + [getOrDefault()](#getordefault())
+    + [getOrDefault()](#getordefault)
 - [ArrayList](#arraylist)
   * [2차원 ArrayList선언](#2차원-arraylist선언)
   * [ArrayList와 Vector의 차이](#arraylist와-vector의-차이)
