@@ -1,12 +1,4 @@
-- [HashMap<K,V>](#hashmap-k-v-)
-    + [put()](#put--)
-- [Map](#map)
-    + [Map의 forEach 쓰는 방법](#map--foreach------)
-    + [getOrDefault()](#getordefault--)
-- [ArrayList](#arraylist)
-  * [2차원 ArrayList선언](#2---arraylist--)
-  * [ArrayList와 Vector의 차이](#arraylist--vector----)
-- [HashMap<K,V>](#hashmap\<K\,V\>)
+- [HashMap](#hashmap)
     + [put()](#put)
 - [Map](#map)
     + [Map의 forEach 쓰는 방법](#map의-foreach-쓰는-방법)
@@ -17,7 +9,7 @@
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
 
-## HashMap<K,V>
+## HashMap
 
 #### put()
 
