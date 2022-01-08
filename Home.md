@@ -1,3 +1,4 @@
+<b>자료구조</b>
 - [HashMap](#hashmap)
     + [put()](#put)
 - [Map](#map)
@@ -9,7 +10,9 @@
 
 - [PriorityQueue](#PriorityQueue)  
    + [Comparable vs Comparator](#Comparable-vs-Comparator)  
-   + [Peek vs Poll](#Peek-vs-Poll)  
+   + [Peek vs Poll](#Peek-vs-Poll)
+
+<b>알고리즘</b>  
 - [Dijkstra Algorithm](#다익스트라)
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
