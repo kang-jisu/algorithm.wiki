@@ -9,7 +9,7 @@
 
 - [PriorityQueue](#PriorityQueue)  
    + [Comparable vs Comparator](#Comparable-vs-Comparator)  
-   + [Peek vs Poll](#Peek-vs-Poll]
+   + [Peek vs Poll](#Peek-vs-Poll)  
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
 
