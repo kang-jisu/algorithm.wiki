@@ -6,9 +6,10 @@
 - [ArrayList](#arraylist)
   * [2차원 ArrayList선언](#2차원-arraylist선언)
   * [ArrayList와 Vector의 차이](#arraylist와-vector의-차이)
+
 - [PriorityQueue](#PriorityQueue)  
- * [Comparable vs Comparator](#Comparable-vs-Comparator)  
- * [peek vs poll](#peek-vs-poll]
+   + [Comparable vs Comparator](#Comparable-vs-Comparator)  
+   + [peek vs poll](#peek-vs-poll]
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
 
