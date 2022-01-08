@@ -6,7 +6,7 @@
 - [ArrayList](#arraylist)
   * [2차원 ArrayList선언](#2차원-arraylist선언)
   * [ArrayList와 Vector의 차이](#arraylist와-vector의-차이)
-- [PriorityQueue](#PriorityQueue)
+- [PriorityQueue](#PriorityQueue)  
  * [Comparable vs Comparator](#Comparable-vs-Comparator)  
  * [peek vs poll](#peek-vs-poll]
 
