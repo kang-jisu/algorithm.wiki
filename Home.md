@@ -83,6 +83,8 @@ return 1인 경우 순서 swap . 0이거나 -1인경우 두 값 순서 보존
 ### Peek vs Poll
 `peek` : 확인 ( 지우지 않음)  
 `poll` : 반환하면서 꺼냄 
+<br/>
+---
 
 ### 다익스트라
 음의 가중치가 없는 그래프의 한 노드에서 모든 노드까지의 최단거리를 구하는 알고리즘  
@@ -102,5 +104,7 @@ return 1인 경우 순서 swap . 0이거나 -1인경우 두 값 순서 보존
 최대는 간선 수 만큼의 연산이 일어난다.   
 우선순위큐에서 추출한 노드와 이미 저장된 최소 비용 배열을 비교해 큐의 값이 크면 스킵해주어야한다 (방문 여부 체크 안하는 대신 이 로직이 필요하다)  
 
-<b>우선순위 큐 선언하면서 비교함수 커스텀하는법</b>
-`pq = new PriorityQueue<Edge>((o1,o2) -> Integer.compare(o1.weight, o2.weight));`
+<b>우선순위 큐 선언하면서 비교함수 커스텀하는법</b>. 
+```java
+pq = new PriorityQueue<Edge>((o1,o2) -> Integer.compare(o1.weight, o2.weight));
+```
