@@ -10,7 +10,7 @@
 - [PriorityQueue](#PriorityQueue)  
    + [Comparable vs Comparator](#Comparable-vs-Comparator)  
    + [Peek vs Poll](#Peek-vs-Poll)  
-- [다익스트라](#다익스트라)
+- [Dijkstra Algorithm](#다익스트라)
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
 
@@ -89,12 +89,12 @@ return 1인 경우 순서 swap . 0이거나 -1인경우 두 값 순서 보존
 
 <b>구현 방법</b>
 초기화는 `Integer.MAX_VALUE`(매우 큰 값)  
-- 인접 행렬
+- 인접 행렬  
 방문 여부 체크 용 배열 , 각 노드까지의 최소 비용 저장할 배열 필요   
 1. 배열을 한번씩 돌며 방문하지 않는 노드중 최소비용을 찾는다. (N)  
 2. 최종 선택된 노드를 방문처리 한다.  
 3. 해당 선택 노드를 기준으로 인접 노드의 최소 값을 갱신한다 (N)  
-- 우선순위 큐
+- 우선순위 큐  
 갱신된 노드를 제외하고는 모두 INF값을 가지므로 방문여부를 고려해줄 필요가 없어진다.   
 최대는 간선 수 만큼의 연산이 일어난다.   
 우선순위큐에서 추출한 노드와 이미 저장된 최소 비용 배열을 비교해 큐의 값이 크면 스킵해주어야한다 (방문 여부 체크 안하는 대신 이 로직이 필요하다)  
