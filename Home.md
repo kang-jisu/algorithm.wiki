@@ -80,9 +80,11 @@ Comparator<> 인터페이스를 implements 한 후 compare() 메서드 override 
 기본 정렬 기준과 다르게 정렬 하고 싶을 경우 사용하는 인터페이스
 return 1인 경우 순서 swap . 0이거나 -1인경우 두 값 순서 보존
 
-### Peek vs Poll
+### Peek vs Poll  
+
 `peek` : 확인 ( 지우지 않음)  
 `poll` : 반환하면서 꺼냄 
+
 <br/>
 ---
 
