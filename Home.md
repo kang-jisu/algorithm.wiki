@@ -6,6 +6,9 @@
 - [ArrayList](#arraylist)
   * [2차원 ArrayList선언](#2차원-arraylist선언)
   * [ArrayList와 Vector의 차이](#arraylist와-vector의-차이)
+- [PriorityQueue](#PriorityQueue)
+ * [Comparable vs Comparator](#Comparable-vs-Comparator)
+ * [peek vs poll](#peek-vs-poll]
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
 
@@ -57,3 +60,21 @@ getOrDefault(Object key, V DefaultValue)
 ### ArrayList와 Vector의 차이
 Vector는 쓰레드마다 하나만 생성해서 쓰레드에 안전하다. 대신 매번 동기화가 이루어지므로 단일 쓰레드일 경우 ArrayList가 빠르다. 
 기본적인 기능은 ArrayList와 Vector가 동일함 
+
+
+## PriorityQueue
+
+### Comparable vs Comparator
+#### Comparable
+Comparable<> 인터페이스를 implements 하고 compareTo 함수 override 필요
+기본적으로 적용되는 정렬 기준 이 되는 메서드를 정의하는 인터페이스
+return 1인 경우 순서 보존. 0이거나 -1인경우 두 값 swap
+
+#### Comparator
+Comparator<> 인터페이스를 implements 한 후 compare() 메서드 override 필요
+기본 정렬 기준과 다르게 정렬 하고 싶을 경우 사용하는 인터페이스
+return 1인 경우 순서 swap . 0이거나 -1인경우 두 값 순서 보존
+
+### peek vs poll
+peek : 확인 ( 지우지 않음)
+poll : 반환하면서 꺼냄 
