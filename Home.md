@@ -14,6 +14,8 @@
 
 <b>알고리즘</b>  
 - [Dijkstra Algorithm](#다익스트라)
+- [Disjoint Set](#Disjoint-Set)
+
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
 
@@ -109,4 +111,26 @@ return 1인 경우 순서 swap . 0이거나 -1인경우 두 값 순서 보존
 <b>우선순위 큐 선언하면서 비교함수 커스텀하는법</b>. 
 ```java
 pq = new PriorityQueue<Edge>((o1,o2) -> Integer.compare(o1.weight, o2.weight));
+```
+
+
+### Disjoint Set
+> 분리 집합, Union Find
+
+<b>find(int a) </b>
+```java
+if( a== parent[a] ) return a; // 부모가 없다면 자신이 조상
+else return parent[a] = find(parent[a]); // 최종 조상 탐색하며 거쳐가는 경로의 요소들을 조상 바로 밑에 붙여준다 (1)
+```
+- (1)번 과정을 통해 트리의 depth가 줄어들면서 연산이 NlogN시간에 진행되게 할 수 있다. 
+
+<b>Union(int a, int b)</b>
+```java
+int parentA = find(a);
+int parentB = find(b);
+if(parentA != parentB ) {
+ parent[b] = a;
+ size[a] += size[b];
+ size[b] = 1;
+}
 ```
