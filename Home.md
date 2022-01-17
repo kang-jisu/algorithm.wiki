@@ -116,21 +116,22 @@ pq = new PriorityQueue<Edge>((o1,o2) -> Integer.compare(o1.weight, o2.weight));
 
 ### Disjoint Set
 > 분리 집합, Union Find
+교집합이 존재하지 않는 둘 이상의 집합을 말한다. 서로 구분되어야 하는 데이터 집합을 다룰 때 유용하다.
 
 <b>find(int a) </b>
 ```java
-if( a== parent[a] ) return a; // 부모가 없다면 자신이 조상
-else return parent[a] = find(parent[a]); // 최종 조상 탐색하며 거쳐가는 경로의 요소들을 조상 바로 밑에 붙여준다 (1)
+  if( a== parent[a] ) return a; // 부모가 없다면 자신이 조상
+  else return parent[a] = find(parent[a]); // 최종 조상 탐색하며 거쳐가는 경로의 요소들을 조상 바로 밑에 붙여준다 (1)
 ```
 - (1)번 과정을 통해 트리의 depth가 줄어들면서 연산이 NlogN시간에 진행되게 할 수 있다. 
 
 <b>Union(int a, int b)</b>
 ```java
-int parentA = find(a);
-int parentB = find(b);
-if(parentA != parentB ) {
- parent[b] = a;
- size[a] += size[b];
- size[b] = 1;
-}
+  int parentA = find(a);
+  int parentB = find(b);
+  if(parentA != parentB ) {
+    parent[b] = a;
+    size[a] += size[b];
+    size[b] = 1;
+  }
 ```
