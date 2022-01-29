@@ -16,6 +16,7 @@
 - [Dijkstra Algorithm](#다익스트라)
 - [Disjoint Set](#Disjoint-Set)
 - [Topological Sort](#위상정렬)
+- [조합](#조합)
 
 
 [목차 생성 사이트](https://ecotrust-canada.github.io/markdown-toc/)
@@ -155,4 +156,61 @@ pq = new PriorityQueue<Edge>((o1,o2) -> Integer.compare(o1.weight, o2.weight));
 해당 도로가 최대 시간 경로에 포함되어 있기 때문에, 쉬엄쉬엄 지나갈 수 없음을 의미한다.
 시자도시에서 도착도시로의 최대 소모시간 경로에 있는 모든 도로의 수를 세어준다.
 역방향으로 진행하며 해당 도시에서 소요시간이 해당도시의 max - 선수도시의 max가 아니라면 해당 경로가 아닐것이다. 
+   
+### 조합
 
+N개의 숫자에서 r개의 수를 순서 없이 뽑는 경우
+
+nCr
+
+- `n-1Cr-1 + n-1Cr`
+
+- `n! /( (n-r)! * r!)`
+
+  하나의 원소를 선택할 경우 + 하나의 원소를 선택하지 않을 경우를 나타낸다.
+
+  예를들어 (1,2,3)중에 2개를 뽑는 조합 3C2는
+
+  - 1을 뽑는 경우 - 나머지 (2,3)에서 1개 : 
+    - 2를 뽑는 경우  : 1,2
+    - 2를 뽑지 않는 경우 - 3 : 1,3
+  - 1를 뽑지 않는경우 - 나머지 (2,3)에서 2개 : 2,3
+
+#### 백트래킹
+```java
+  static void permutation(int depth, int r) {
+
+        if (r == 0) {
+            for (int i = 1; i <= N; i++) {
+                if (visit[i] == 1) System.out.print(i + " ");
+            }
+            System.out.println("");
+            return;
+        }
+        for (int i = depth; i <= N; i++) {
+            visit[i] = 1;
+            permutation(i + 1, r - 1);
+            visit[i] = 0;
+        }
+    }
+```
+
+#### 재귀
+```java
+    static void recursive(int depth, int r) {
+        if( r==0 ){
+            for (int i = 1; i <= N; i++) {
+                if (visit[i] == 1) System.out.print(i + " ");
+            }
+            System.out.println("");
+            return;
+        }
+        if(depth == N+1) {
+            return ;
+        }
+        visit[depth]=1;
+        recursive(depth+1, r-1);
+        visit[depth]=0;
+        recursive(depth+1, r);
+    }
+```
