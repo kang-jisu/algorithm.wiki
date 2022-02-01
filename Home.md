@@ -4,6 +4,8 @@
 - [Map](#map)
     + [Map의 forEach 쓰는 방법](#map의-foreach-쓰는-방법)
     + [getOrDefault()](#getordefault)
+- [HashSet](#hashSet)
+    + [add()](#add)
 - [ArrayList](#arraylist)
   * [2차원 ArrayList선언](#2차원-arraylist선언)
   * [ArrayList와 Vector의 차이](#arraylist와-vector의-차이)
@@ -56,6 +58,20 @@ getOrDefault(Object key, V DefaultValue)
 ```java
  hash.put(parti, hash.getOrDefault(parti,0)+1);
 ```
+
+
+## HashSet
+
+#### add()
+
+HashSet에 인자로 전달된 아이템을 저장하고, HashSet에 존재하지 않는 아이템이라면 true, 존재하는 아이템이라면 false를 리턴합니다.
+
+
+```java
+if(reportedArr.get(reporting[0]).add(reporting[1]))
+   reportedCnt.put(reporting[1], reportedCnt.get(reporting[1])+1);
+```
+
 
 ## ArrayList
 
