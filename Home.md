@@ -4,6 +4,7 @@
 - [Map](#map)
     + [Map의 forEach 쓰는 방법](#map의-foreach-쓰는-방법)
     + [getOrDefault()](#getordefault)
+    + [computeIfAbsent()](#computeIfAbsent)
 - [HashSet](#hashSet)
     + [add()](#add)
 - [ArrayList](#arraylist)
@@ -57,6 +58,12 @@ getOrDefault(Object key, V DefaultValue)
 
 ```java
  hash.put(parti, hash.getOrDefault(parti,0)+1);
+```
+
+#### computeIfAbsent()
+Key값에 해당하는 value가 존재한다면 가져와서 사용하고 없다면 새로 만들어준다.
+```java
+map.computeIfAbsent(key, s-> new ArrayList<>());
 ```
 
 
